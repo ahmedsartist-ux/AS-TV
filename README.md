@@ -15,7 +15,7 @@
 | أندرويد 7 أو أحدث، وشاشات وبوكسات أندرويد TV | [**AS-TV-android.apk**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-android.apk) |
 | آيفون وآيباد (بيتسطّب بـ Sideloadly) | [**AS-TV-iphone.ipa**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-iphone.ipa) |
 
-الإصدار الحالي: **1.6.4**. اللينكات دي دايمًا بتجيب أحدث نسخة، والبرنامج بيقولك لوحده لما تنزل نسخة جديدة ويحدّث نفسه من جوّه (التفعيل والاشتراكات زي ما هم).
+الإصدار الحالي: **1.6.5**. اللينكات دي دايمًا بتجيب أحدث نسخة، والبرنامج بيقولك لوحده لما تنزل نسخة جديدة ويحدّث نفسه من جوّه (التفعيل والاشتراكات زي ما هم).
 
 💡 **الأسهل:** صفحة البرنامج في [**AS Store**](https://ahmedsartist-ux.github.io/#/app/astv) بتختار الملف المناسب لجهازك وفيها الخطوات.
 

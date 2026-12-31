@@ -11,11 +11,11 @@
 | جهازك | الملف |
 |---|---|
 | أي ماك (Apple Silicon و Intel) | [**AS-TV-mac.zip**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-mac.zip) |
-| ويندوز 10 و11 (64 بت) | [**AS-TV-windows.zip**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-windows.zip) |
+| ويندوز 10 و11 (64 بت) | [**AS-TV-Setup.exe**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-Setup.exe) |
 | أندرويد 7 أو أحدث، وشاشات وبوكسات أندرويد TV | [**AS-TV-android.apk**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-android.apk) |
 | آيفون وآيباد (بيتسطّب بـ Sideloadly) | [**AS-TV-iphone.ipa**](https://github.com/ahmedsartist-ux/AS-TV/releases/latest/download/AS-TV-iphone.ipa) |
 
-الإصدار الحالي: **2.0.0**. اللينكات دي دايمًا بتجيب أحدث نسخة، والبرنامج بيقولك لوحده لما تنزل نسخة جديدة ويحدّث نفسه من جوّه (التفعيل والاشتراكات زي ما هم).
+الإصدار الحالي: **2.0.1**. اللينكات دي دايمًا بتجيب أحدث نسخة، والبرنامج بيقولك لوحده لما تنزل نسخة جديدة ويحدّث نفسه من جوّه (التفعيل والاشتراكات زي ما هم).
 
 💡 **الأسهل:** صفحة البرنامج في [**AS Store**](https://ahmedsartist-ux.github.io/#/app/astv) بتختار الملف المناسب لجهازك وفيها الخطوات.
 
@@ -26,9 +26,13 @@
 
 ## الويندوز
 
-1. كليك يمين على الملف ← **Extract All**.
-2. افتح فولدر **AS TV** وشغّل **AS TV.exe** (تقدر تعمل له Send to ← Desktop).
-3. لو ظهرت «Windows protected your PC»: **More info** ← **Run anyway**.
+1. دبل كليك على **AS-TV-Setup.exe**.
+2. لو ظهرت «Windows protected your PC»: **More info** ← **Run anyway**.
+3. دوس **Yes**، وبعدين **تنصيب**. هتلاقي البرنامج في قايمة Start وعلى سطح المكتب.
+
+عايز تشيله؟ من **الإعدادات ← التطبيقات** أو من الكنترول بانل.
+
+**عندك نسخة قديمة في فولدر (2.0.0 أو أقدم)؟** زرار التحديث اللي جوّاها مش بيكمّل، فنزّل `AS-TV-Setup.exe` وسطّبه مرة واحدة. الاشتراكات والتفعيل بيفضلوا زي ما هم، والفولدر القديم امسحه بعدها. ومن هنا ورايح التحديث من جوّه البرنامج.
 
 ## الأندرويد
 
@@ -74,7 +78,7 @@
 - لوجوهات القنوات اللي السيرفر مش باعتها بتيجي من مكتبة [iptv-org](https://github.com/iptv-org/database) المفتوحة.
 - بحث في كل حاجة، والمفضلة، وأكتر من اشتراك.
 
-📄 دليل الماك والويندوز خطوة بخطوة: [**دليل التثبيت والتفعيل (PDF)**](Install-Guide-AR.pdf)
+📄 دليل الماك خطوة بخطوة: [**دليل التثبيت والتفعيل (PDF)**](Install-Guide-AR.pdf)
 
 ---
 
